@@ -35,5 +35,22 @@
   "exclude": [
     "resources/**/*",
     "**/*.snapshot/**/*"
+  ],
+  "references": [
+    {
+      "path": "../../../tools/@aws-cdk/cdk-build-tools"
+    },
+    {
+      "path": "../../@aws-cdk/integ-tests-alpha"
+    },
+    {
+      "path": "../../../tools/@aws-cdk/pkglint"
+    },
+    {
+      "path": "../../@aws-cdk/region-info"
+    },
+    {
+      "path": "../../aws-cdk-lib"
+    }
   ]
 }
